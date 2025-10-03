@@ -327,8 +327,13 @@ namespace Bai._0010021223_inc {
   }
 
   /** Statenumber: Status number */
+  @inherit(r)
   @ext(0xab, 0)
-  model Statenumber is ReadonlyRegister<UCH>;
+  model Statenumber {
+    /** status number */
+    @values(Values_Statenumber)
+    value: UCH;
+  }
 
   /** WaterpressureBranchControlOff_DK: Water pressure branch control switch */
   @ext(0xaf, 0)
@@ -965,6 +970,44 @@ namespace Bai._0010021223_inc {
     solarpump: 7,
     remotecontrol: 8,
   }
+
+  enum Values_Statenumber {
+    No_requirement: 0,
+    Fan_prerun: 1,
+    Pump_prerun: 2,
+    Burner_ignition: 3,
+    Burner_on: 4,
+    Pump_Fan_overrun: 5,
+    Fan_overrun: 6,
+    Pump_overrun: 7,
+    Temporary_shutdown_of_burner: 8,
+    DHW_Requirement: 20,
+    DHW_Fan_prerun: 21,
+    DHW_Pump_prerun: 22,
+    DHW_Burner_ignition: 23,
+    DHW_Burner_on: 24,
+    DHW_Pump_Fan_overrun: 25,
+    DHW_Fan_overrun: 26,
+    DHW_Pump_overrun: 27,
+    DHW_Temporary_shutdown_of_burner: 28,
+    No_heat_demand_Room_thermostat: 30,
+    No_heat_demand_various: 31,
+    Fan_waiting_time: 32,
+    Frost_protection_active: 34,
+    UFH_contact_open: 39,
+    Flue_non_return_flap_closed: 42,
+    Frost_protection_Comfort_Minimum_load: 46,
+    Product_in_waiting_time_Water_deficiency: 53,
+    Waiting_period_Water_shortage: 54,
+    Product_purging_active: 88,
+    Demo_mode: 91,
+    Self_test_Return_temperature_sensor_96: 96,
+    Self_test_Return_temperature_sensor_98: 98,
+    Internal_automatic_test_programmes: 99,
+    Purging_the_combustion_chamber: 108,
+    Standby_mode: 109
+  }
+
   @condition(Id.Id.sw, ">=413")
   namespace SW {
     /** d.92 APC_ComStatus_DK: actoSTORE communication status */

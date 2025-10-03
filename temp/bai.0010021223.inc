@@ -71,7 +71,7 @@ r,,,Testbyte,Testbyte (relevant for testers),,,b509,0d9900,value,,UCH,,,
 r,,,DSN,DSN: Device Specific number,,,b509,0d9a00,value,,UIN,,,
 r,,,TargetFanSpeedOutput,Target fan speed,,,b509,0d9f00,value,,UIN,,rpm,Target fan speed
 r,,,PowerValue,Power number,,,b509,0daa00,value,,HEX:6,,,Power value of the boiler (minimum and maximum)
-r,,,Statenumber,Statenumber: Status number,,,b509,0dab00,value,,UCH,,,
+r,,,Statenumber,Statenumber: Status number,,,b509,0dab00,value,,UCH,0=No_requirement;1=Fan_prerun;2=Pump_prerun;3=Burner_ignition;4=Burner_on;5=Pump_Fan_overrun;6=Fan_overrun;7=Pump_overrun;8=Temporary_shutdown_of_burner;20=DHW_Requirement;21=DHW_Fan_prerun;22=DHW_Pump_prerun;23=DHW_Burner_ignition;24=DHW_Burner_on;25=DHW_Pump_Fan_overrun;26=DHW_Fan_overrun;27=DHW_Pump_overrun;28=DHW_Temporary_shutdown_of_burner;30=No_heat_demand_Room_thermostat;31=No_heat_demand_various;32=Fan_waiting_time;34=Frost_protection_active;39=UFH_contact_open;42=Flue_non_return_flap_closed;46=Frost_protection_Comfort_Minimum_load;53=Product_in_waiting_time_Water_deficiency;54=Waiting_period_Water_shortage;88=Product_purging_active;91=Demo_mode;96=Self_test_Return_temperature_sensor_96;98=Self_test_Return_temperature_sensor_98;99=Internal_automatic_test_programmes;108=Purging_the_combustion_chamber;109=Standby_mode,,status number
 r,,,WaterpressureBranchControlOff,WaterpressureBranchControlOff_DK: Water pressure branch control switch,,,b509,0daf00,value,,UCH,0=off;1=on,,
 r,,,DSNStart,DSN starting address,,,b509,0d3104,value,,UIN,,,
 r,,,ExtStorageModulCon,VR65 memory module: External memory module (VR65) connected,,,b509,0dbf00,value,,UCH,0=no;1=yes,,
