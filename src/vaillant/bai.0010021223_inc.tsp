@@ -26,6 +26,23 @@ namespace Bai._0010021223_inc {
   @auth("service_NOT_YET_CONFIRMED")
   @base(MF, 0x9, 0xe)
   model ws_1 {}
+
+  // ##### Additional to items in hcmode #####
+  /** default *r_1*/
+  @base(MF, 0x11)
+  model r_1 {}
+
+  /** Status00 */
+  @inherit(r_1)
+  @ext(0x0)
+  model Status00 {
+    temp: temp;
+    press: press;
+    press_1: press;
+    hcmode: hcmode2;
+    unknown_value: UCH;
+  }
+
   // ##### Diagnose Ebene 1 #####
 
   /** d.00 heating partload */

@@ -5,6 +5,7 @@ type,circuit,level,name,comment,qq,zz,pbsb,id,*name,part,type,divisor/values,uni
 [id_sw>=413]r,,,APCComStatus,d.92 APC_ComStatus_DK: actoSTORE communication status,,,b509,0d6200,value,,UCH,,,
 [id_sw>=413]r,,,APCLegioProtection,d.74 APC_LegioProtection,,,b509,0d9704,value,,UCH,,,Legionella protection for internal storage
 [id_sw>=413]w,,install_NOT_YET_CONFIRMED,APCLegioProtection,d.74 APC_LegioProtection,,,b509,0e9704,value,,UCH,,,Legionella protection for internal storage
+r,,,Status00,Status00,,,b511,00,temp,,D2C,,°C,temperature,press,,FLT,,bar,pressure,press_1,,FLT,,bar,pressure,hcmode,,UCH,0=off;1=cooling;3=heat;4=water,,boiler mode,unknown_value,,UCH,,,
 r,,,PartloadHcKW,d.00 heating partload,,,b509,0d6c00,value,,UCH,,kW,Heating part load
 w,,install_NOT_YET_CONFIRMED,PartloadHcKW,d.00 heating partload,,,b509,0e6c00,value,,UCH,,kW,Heating part load
 r,,,WPPostrunTime,d.01 central heating overrun time,,,b509,0d6400,value,,UCH,,min,water pump overrun time for heating mode
